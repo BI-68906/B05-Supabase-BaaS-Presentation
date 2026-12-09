@@ -5,7 +5,7 @@
 **Lecturer:** Jakub Sitek  
 
 ## Required Submission Links
-* **GitHub Repository:** []
+* **GitHub Repository:** [* **GitHub Repository:** https://github.com/vistula-team-project-73888/B05-Supabase-BaaS-Presentation]
 * **YouTube Recording:** []
 * **PowerPoint Presentation (.pptx):** [https://github.com/vistula-team-project-73888/B05-Supabase-BaaS-Presentation/blob/main/B05_Supabase.pptx]
 
